@@ -2,7 +2,7 @@
 
 How fast do you really type? Type a passage and get your words per minute and accuracy, with live feedback on every character.
 
-**Live demo:** https://typing-speed-test.vercel.app
+**Live demo:** https://typing-speed-test-enoch.vercel.app
 
 ## Features
 
