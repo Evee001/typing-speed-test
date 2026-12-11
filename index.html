@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typing Speed Test</title>
+    <meta name="description" content="How fast do you really type? A clean typing test with live feedback, WPM and accuracy." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101418'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='monospace' font-size='30' fill='%23ffb547'%3E_%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <p class="kicker">Typing Speed Test</p>
+        <h1>How fast do you <span>really</span> type?</h1>
+        <p class="sub">The timer starts on your first keystroke. Type the passage, then press Finish or just complete it.</p>
+      </header>
+
+      <section class="stats" aria-label="Live stats">
+        <div><span class="label">Time</span><span class="value" id="time">0.0s</span></div>
+        <div><span class="label">WPM</span><span class="value" id="wpm">0</span></div>
+        <div><span class="label">Accuracy</span><span class="value" id="acc">100%</span></div>
+      </section>
+
+      <section class="card">
+        <p class="passage" id="passage" aria-live="polite"></p>
+        <label class="sr-only" for="input">Type the passage here</label>
+        <textarea id="input" rows="4" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Start typing to begin…"></textarea>
+        <div class="actions">
+          <button id="finish" class="primary" disabled>Finish</button>
+          <button id="reset">New passage</button>
+        </div>
+      </section>
+
+      <section class="result" id="result" hidden aria-live="polite"></section>
+
+      <footer>
+        Started life as a Python Tkinter app, rebuilt for the browser.
+        <a href="https://github.com/Evee001/typing-speed-test" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
